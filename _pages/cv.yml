@@ -1,0 +1,135 @@
+# CV data for the al-folio CV page.
+#
+# IMPORTANT: the template only recognises these exact section names:
+#   Education, Experience, Awards (or "Honors and Awards"), Publications,
+#   Skills, Languages, Projects, ...
+# Any other section name is drawn by a simple fallback that only supports
+# one-line entries ("label"/"details") or bullets ("bullet").
+
+cv:
+  name: Soundouss Messoudi
+  label: Assistant Professor (ECC), Université de Technologie de Compiègne
+  email: soundouss.messoudi@hds.utc.fr
+  website: https://m-soundouss.github.io/
+  summary: Assistant Professor at UTC and member of the Heudiasyc laboratory (UMR CNRS 7253). My research focuses on conformal prediction, uncertainty quantification and trustworthy AI.
+  location: Compiègne, France
+  address:
+    street: 57 avenue de Landshut
+    city: Compiègne
+    postalCode: "60203"
+    countryCode: FR
+  social_networks:
+    - network: LinkedIn
+      username: soundoussmessoudi
+    - network: GitHub
+      username: M-Soundouss
+    - network: Google Scholar
+      username: 2JqnKisAAAAJ
+
+  sections:
+    Research Interests:
+      - bullet: Conformal prediction and distribution-free uncertainty quantification
+      - bullet: Trustworthy AI and Explainable AI
+
+    Education:
+      - institution: Université de Technologie de Compiègne (UTC)
+        area: Computer Science
+        degree: PhD
+        location: Compiègne, France
+        start_date: 2019
+        end_date: 2022
+        highlights:
+          - "**Thesis:** Conformal prediction methods for complex data: application to real estate management. Defended on 9 December 2022."
+          - "**Supervisors:** Sébastien Destercke and Sylvain Rousseau."
+          - "**Jury:** Yves Grandvalet (president), Henrik Boström and Ines Couso (reviewers), Mohamed Hebiri and Marie-Jeanne Lesot (examiners)."
+      - institution: Université Paris Dauphine
+        area: Computer Science and Intelligent Systems (Machine Learning track)
+        degree: Research Master ISI (now IASD)
+        location: Paris, France
+        start_date: 2017
+        end_date: 2018
+      - institution: ENSIAS
+        area: Computer Science (Business Intelligence and Analytics track)
+        degree: Engineering degree
+        location: Rabat, Morocco
+        start_date: 2013
+        end_date: 2016
+
+    Experience:
+      - company: UTC – Heudiasyc, UMR CNRS 7253
+        position: Assistant Professor (contractual teaching and research position, ECC)
+        location: Compiègne, France
+        start_date: 2024-02
+        highlights:
+          - "**Research and supervision:** co-supervision of PhD work on time-series forecasting and object detection, focused on distribution-free conformal uncertainty quantification."
+          - "**Teaching and responsibilities:** coordinator of the *Indexing and Information Retrieval* course and co-coordinator of *Logic and Problem Solving* (2024). Leader of the working group on generative AI. Supervision of end-of-studies internships."
+      - company: UTC – Heudiasyc, UMR CNRS 7253
+        position: Temporary Teaching and Research Associate (ATER), full time
+        location: Compiègne, France
+        start_date: 2022-09
+        end_date: 2024-01
+        highlights:
+          - "**Research and supervision:** supervision of a research project applying Mondrian conformal prediction to enterprise disk scrubbing."
+          - "**Teaching:** engineering-level courses in AI (*Machine Learning*, *Logic and Problem Solving*)."
+      - company: UTC – Heudiasyc, UMR CNRS 7253
+        position: Doctoral Researcher
+        location: Compiègne, France
+        start_date: 2019-02
+        end_date: 2022-08
+        highlights:
+          - "Developed new conformal prediction methods for multi-target regression, published in *Pattern Recognition* and at international conferences (Best Student Paper Award at COPA 2020)."
+          - "Collaboration with the real estate division of Sopra Steria: conformal prediction applied to rental-debt forecasting (40% increase in the true positive rate)."
+      - company: INRAE – MaIAGE unit
+        position: Machine Learning Research Intern
+        location: Jouy-en-Josas, France
+        start_date: 2018-04
+        end_date: 2018-09
+        highlights:
+          - "**Topic:** computer vision for early assessment of bovine embryo viability from 2D microscopy films."
+          - "Improved the accuracy and interpretability of viability prediction with Random Forests and Decision Trees on tabular data."
+          - "Built a deep learning pipeline for embryo analysis: U-Net segmentation (Dice 0.96) and LRCN video classification (86% accuracy)."
+      - company: Umanis (CGI) for ENTSOG
+        position: Business Intelligence Engineer, then BI Technical Lead
+        location: Casablanca, Morocco
+        start_date: 2016-02
+        end_date: 2017-09
+        highlights:
+          - "Evolutionary application maintenance of the ENTSOG transparency platform."
+          - "**BI Technical Lead (May–Sep 2017):** led a team of 3 engineers, coordinated client schedules, wrote technical specifications and cost estimates."
+          - "**BI Engineer (Feb 2016–Feb 2017):** analysed and fixed ETL bugs to ensure data quality, developed and deployed new features."
+
+    Honors and Awards:
+      - title: ENFIELD mobility grant (€14,400)
+        date: "2026"
+        awarder: ENFIELD project
+        summary: Funding for the 6-month project ConfSort on conformal models for plastic waste sorting, with IMT Mines Alès and DTI.
+      - title: Best Student Paper Award
+        date: "2020"
+        awarder: COPA 2020 (Conformal and Probabilistic Prediction with Applications)
+        summary: "For the paper *Conformal multi-target regression using neural networks*."
+
+    Supervision:
+      - label: Abd Al-Rahman Hourani (PhD, since 2025)
+        details: Extending the prediction horizon of road scenes with conformal prediction for robust ADAS planning (L2+/L3). CIFRE thesis with Renault Ampere, co-supervised with Sylvain Rousseau and Stefano Masi.
+      - label: Bruce Cyusa Mukama (PhD, 2023–2027)
+        details: Conformal uncertainty quantification algorithms for computer vision. Co-supervised with Sébastien Destercke and Sylvain Rousseau.
+      - label: Rahul Vishwakarma (research project, 2023)
+        details: Enterprise disk scrubbing based on Mondrian conformal predictors, supervised remotely. Paper published at COPA 2023.
+
+    Teaching:
+      - label: Total
+        details: More than 800 hours at UTC (engineering students, full-time and work-study)
+      - label: Courses
+        details: LO17 Indexing and Information Retrieval (coordinator), IA02 Logic and Problem Solving, SY02 Statistical Methods, SY09 Data Science, SY19 Machine Learning, ML01 Machine Learning for Everyone, IA01 AI Representation
+
+    Service:
+      - label: PhD jury
+        details: Examiner for the PhD thesis of Vincent Blot, Université Paris-Saclay (11 December 2025)
+      - label: Program committee
+        details: Program Chair of COPA (Conformal and Probabilistic Prediction with Applications)
+      - label: Reviewing
+        details: Pattern Recognition, Machine Learning, COPA, IJAR, AAAI, ECAI
+      - label: Organisation
+        details: MoroccoAI conference (2021–2024) and summer schools (2023, 2025); Workshop on Uncertainty in Machine Learning (WUML 2021); Heudiasyc laboratory day (2024)
+      - label: Seminars
+        details: Co-organiser of the bi-monthly seminars of the CID team, Heudiasyc (2021–2022)
