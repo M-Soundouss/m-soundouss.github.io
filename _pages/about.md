@@ -2,33 +2,42 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Assistant Professor (ECC) at <a href="https://www.utc.fr/en/">Université de Technologie de Compiègne</a> – <a href="https://www.hds.utc.fr/en/">Heudiasyc Laboratory</a> (UMR CNRS 7253)
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>Heudiasyc – UMR CNRS 7253</p>
+    <p>Université de Technologie de Compiègne</p>
+    <p>57 avenue de Landshut</p>
+    <p>60203 Compiègne Cedex, France</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 announcements:
   enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
+  scroll: true # adds a vertical scroll bar if there are more than 3 news items
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am an Assistant Professor (contractual teaching and research position, *ECC*) at the [Université de Technologie de Compiègne (UTC)](https://www.utc.fr/en/), and a member of the CID team (Knowledge, Uncertainty, Data) of the [Heudiasyc laboratory](https://www.hds.utc.fr/en/). I received my PhD in Computer Science from UTC in December 2022, under the supervision of [Sébastien Destercke](https://www.hds.utc.fr/~sdesterc/dokuwiki/) and [Sylvain Rousseau](https://www.hds.utc.fr/~syrousse/dokuwiki/).
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+## Research
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+My work focuses on **trustworthy AI and uncertainty quantification**, and more specifically on **conformal prediction**: a distribution-free statistical framework that turns the output of any machine learning model into prediction regions with a guaranteed confidence level. During my PhD, I extended conformal prediction to models with several outputs, which was an open problem. I proposed hyper-rectangular regions with Bonferroni-style corrections, regions based on copulas to model the dependence between targets, and ellipsoidal regions based on the Mahalanobis distance. With my PhD students, I develop conformal methods for computer vision: bounding-box regression for object detection, hierarchical Archimedean copulas, exact finite-sample validity through nested prediction regions, and heterogeneous multi-task prediction (classes and boxes together) with safety-aware prioritisation.
+
+## Supervision and teaching
+
+I co-supervise two PhD students: Bruce Cyusa Mukama (2023–2026, conformal uncertainty quantification for computer vision) and Abd Al-Rahman Hourani (since 2025, CIFRE thesis with Renault Ampere on conformal prediction for robust ADAS planning).
+
+At UTC, I have taught more than 800 hours to engineering students, mostly in AI and data science. I am currently in charge of the *Indexing and Information Retrieval* course (LO17), which I redesigned around generative AI and RAG systems. See the [teaching page]({{ '/teaching/' | relative_url }}) for details.
+
+## Community
+
+I review for journals and conferences such as *Pattern Recognition*, *Machine Learning*, *IJAR*, COPA, AAAI and ECAI. I have helped organise the [MoroccoAI](https://morocco.ai/) conference and summer schools, and the Workshop on Uncertainty in Machine Learning ([WUML 2021](https://sites.google.com/view/wuml2021/)).
