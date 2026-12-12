@@ -1,4 +1,15 @@
-# Keys are lower-cased last names, without accents.
+# Co-authors shown as links in the publication lists.
+#
+# Rules:
+#  - the key is the LAST NAME, lower-cased and without accents
+#  - "firstname" lists every way the first name is written in papers.bib
+#  - add a new co-author by copying a block and changing the name and url
+#  - a co-author needs a "url" to become a link; entries without one are
+#    kept at the bottom as commented templates
+
+# ---------------------------------------------------------------
+# Supervisors and team
+# ---------------------------------------------------------------
 
 "destercke":
   - firstname: ["Sébastien", "Sebastien", "S.", "S"]
@@ -8,6 +19,64 @@
   - firstname: ["Sylvain", "S.", "S"]
     url: https://www.hds.utc.fr/~syrousse/dokuwiki/
 
+# ---------------------------------------------------------------
+# PhD students
+# ---------------------------------------------------------------
+
+# "Cyusa Mukama" is the last name in papers.bib; "mukama" is added as a
+# safety net in case the template only keeps the last word.
+"cyusa mukama":
+  - firstname: ["Bruce", "B.", "B", "Bruce Cyusa", "B. C."]
+    url: https://scholar.google.com/citations?user=rCslcaAAAAAJ&hl=en
+
+"mukama":
+  - firstname: ["Bruce Cyusa", "Bruce", "B. C.", "B.", "B"]
+    url: https://scholar.google.com/citations?user=rCslcaAAAAAJ&hl=en
+
+"hourani":
+  - firstname: ["Abd Al-Rahman", "A. A.-R.", "A."]
+    url: https://www.linkedin.com/in/abd-al-rahman-hourani-62853523b/
+
+# ---------------------------------------------------------------
+# Other co-authors
+# ---------------------------------------------------------------
+
+"masi":
+  - firstname: ["Stefano", "S.", "S"]
+    url: https://www.linkedin.com/in/stefano-masi-789439145/
+
 "imoussaten":
   - firstname: ["Abdelhak", "A.", "A"]
     url: https://scholar.google.com/citations?user=TlEPZUEAAAAJ&hl=en
+
+"vishwakarma":
+  - firstname: ["Rahul", "R.", "R"]
+    url: https://scholar.google.com/citations?user=F2eTslkAAAAJ&hl=en
+
+"bounia":
+  - firstname: ["Louenas", "L.", "L"]
+    url: https://scholar.google.com/citations?user=cfVoeA4AAAAJ&hl=fr
+
+"agoun":
+  - firstname: ["Juba", "J.", "J"]
+    url: https://juba-agoun.github.io/fr/
+
+# ---------------------------------------------------------------
+# Still to fill in: copy a block, remove the "#" signs and add a url
+# ---------------------------------------------------------------
+
+# "mansar":
+#   - firstname: ["Youness", "Y.", "Y"]
+#     url: https://...
+#
+# "hwang":
+#   - firstname: ["Jinha", "J.", "J"]
+#     url: https://...
+#
+# "hedayatipour":
+#   - firstname: ["Ava", "A.", "A"]
+#     url: https://...
+#
+# "carranza-alarcon":
+#   - firstname: ["Yonatan-Carlos", "Y.-C.", "Y.C.", "Y"]
+#     url: https://...

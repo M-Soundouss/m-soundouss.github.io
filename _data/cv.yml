@@ -11,6 +11,9 @@ cv:
     - network: Google Scholar
       username: 2JqnKisAAAAJ
   sections:
+    research_interests:
+      - bullet: Conformal prediction and distribution-free uncertainty quantification
+      - bullet: Trustworthy AI and Explainable AI
     education:
       - institution: Université de Technologie de Compiègne (UTC)
         area: Computer Science
@@ -42,14 +45,14 @@ cv:
         end_date: present
         highlights:
           - "**Research and supervision:** co-supervision of PhD work on time-series forecasting and object detection, focused on distribution-free conformal uncertainty quantification."
-          - "**Teaching and responsibilities:** coordinator of the *Indexing and Information Retrieval* course and co-coordinator of *Logic and Problem Solving* (2024). Member of the working group on generative AI. Supervision of end-of-studies internships."
+          - "**Teaching and responsibilities:** coordinator of the *Indexing and Information Retrieval* course and co-coordinator of *Logic and Problem Solving* (2024). Leader of the working group on generative AI. Supervision of end-of-studies internships."
       - company: UTC – Heudiasyc, UMR CNRS 7253
         position: Temporary Teaching and Research Associate (ATER), full time
         location: Compiègne, France
         start_date: 2022-09
         end_date: 2024-01
         highlights:
-          - "**Research and supervision:** supervision of a Master research project applying Mondrian conformal prediction to enterprise disk scrubbing."
+          - "**Research and supervision:** supervision of a research project applying Mondrian conformal prediction to enterprise disk scrubbing."
           - "**Teaching:** engineering-level courses in AI (*Machine Learning*, *Logic and Problem Solving*)."
       - company: UTC – Heudiasyc, UMR CNRS 7253
         position: Doctoral Researcher
@@ -68,7 +71,7 @@ cv:
           - "**Topic:** computer vision for early assessment of bovine embryo viability from 2D microscopy films."
           - "Improved the accuracy and interpretability of viability prediction with Random Forests and Decision Trees on tabular data."
           - "Built a deep learning pipeline for embryo analysis: U-Net segmentation (Dice 0.96) and LRCN video classification (86% accuracy)."
-      - company: Umanis (CGI)
+      - company: Umanis (CGI) for ENTSOG
         position: Business Intelligence Engineer, then BI Technical Lead
         location: Casablanca, Morocco
         start_date: 2016-02
@@ -87,9 +90,6 @@ cv:
       - name: Rahul Vishwakarma (research project, 2023)
         highlights:
           - "Enterprise disk scrubbing based on Mondrian conformal predictors, supervised remotely. Paper published at COPA 2023."
-      - name: Internships
-        highlights:
-          - "About 14 engineering and Master students supervised during end-of-studies or research internships."
     awards_and_funding:
       - name: ENFIELD mobility grant (€14,400)
         date: 2026
@@ -99,15 +99,11 @@ cv:
         date: 2020
         highlights:
           - "For the paper *Conformal multi-target regression using neural networks*."
-      - name: Poster, ICML 2021 Workshop on Distribution-Free Uncertainty Quantification
-        date: 2021
-        highlights:
-          - "*Copula-based conformal prediction for multi-target regression*."
     service:
       - label: PhD jury
         details: Examiner for the PhD thesis of Vincent Blot, Université Paris-Saclay (11 December 2025)
       - label: Reviewing
-        details: Pattern Recognition, Machine Learning, IJAR, COPA, AAAI, ECAI
+        details: Pattern Recognition, Machine Learning, COPA, IJAR, AAAI, ECAI
       - label: Organisation
         details: MoroccoAI conference (2021–2024) and summer schools (2023, 2025); Workshop on Uncertainty in Machine Learning (WUML 2021); Heudiasyc laboratory day (2024)
       - label: Seminars

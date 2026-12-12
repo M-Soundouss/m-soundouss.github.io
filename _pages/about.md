@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: Assistant Professor (ECC) at <a href="https://www.utc.fr/en/">Université de Technologie de Compiègne</a> – <a href="https://www.hds.utc.fr/en/">Heudiasyc Laboratory</a> (UMR CNRS 7253)
 
@@ -40,4 +40,4 @@ At UTC, I have taught more than 800 hours to engineering students, mostly in AI 
 
 ## Community
 
-I review for journals and conferences such as *Pattern Recognition*, *Machine Learning*, *IJAR*, COPA, AAAI and ECAI. I have helped organise the [MoroccoAI](https://morocco.ai/) conference and summer schools, and the Workshop on Uncertainty in Machine Learning ([WUML 2021](https://sites.google.com/view/wuml2021/)).
+I am a reviewer for journals and conferences such as *Pattern Recognition*, *Machine Learning*, *IJAR*, COPA, AAAI and ECAI. I have helped organise the [MoroccoAI](https://morocco.ai/) conference and summer schools, and the Workshop on Uncertainty in Machine Learning ([WUML 2021](https://sites.google.com/view/wuml2021/)).

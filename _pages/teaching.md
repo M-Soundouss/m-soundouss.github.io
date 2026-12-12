@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /teaching/
-title: teaching
+title: Teaching
 description: Courses taught at the Université de Technologie de Compiègne (UTC).
 nav: true
 nav_order: 3
